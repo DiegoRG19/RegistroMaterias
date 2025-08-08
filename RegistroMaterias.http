@@ -1,0 +1,6 @@
+@RegistroMaterias_HostAddress = http://localhost:5162
+
+GET {{RegistroMaterias_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
